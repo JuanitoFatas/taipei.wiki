@@ -8,3 +8,5 @@
 | name | location | WiFi   | Power Fee | Recommend for working |
 | ---- | -------- | ------ | --------- | --------------------- |
 | Zabu | 20 mins  | 20M/5M | $50       | 2.5 / 5               |
+
+<sub>*location: minutes of travel in nearest MRT</sub>
