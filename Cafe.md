@@ -4,3 +4,7 @@
 - [Zabu](https://www.facebook.com/pages/Zabu食堂咖啡烘培-存在榕樹下/402977626444567)
 - [榕 RON Cafe](https://www.facebook.com/roncafebar)
 - [Fika Fika Cafe](https://www.facebook.com/FikaFikaCafe)
+
+| name | location | WiFi   | Power Fee | Recommend for working |
+| ---- | -------- | ------ | --------- | --------------------- |
+| Zabu | 20 mins  | 20M/5M | $50       | 2.5 / 5               |
