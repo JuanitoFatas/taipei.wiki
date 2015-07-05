@@ -3,3 +3,4 @@
 - Le Park Cafe 公園咖啡館 https://www.facebook.com/pages/Le-park-cafe-公園咖啡館/
 - Zabu https://www.facebook.com/pages/Zabu食堂咖啡烘培-存在榕樹下/
 - 榕 RON Cafe https://www.facebook.com/roncafebar
+- Fika Fika Cafe https://www.facebook.com/FikaFikaCafe
