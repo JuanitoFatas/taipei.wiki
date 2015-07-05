@@ -1,8 +1,8 @@
 - [Homey's Cafe](https://www.facebook.com/homeyscafe)
-- [小米酒咖啡館](https://www.facebook.com/cafexiaomijo)
+- [Xiaomijo 小米酒咖啡館](https://www.facebook.com/cafexiaomijo)
 - [Le Park Cafe 公園咖啡館](https://www.facebook.com/pages/Le-park-cafe-公園咖啡館/89109097845)
-- [Zabu](https://www.facebook.com/pages/Zabu食堂咖啡烘培-存在榕樹下/402977626444567)
-- [榕 RON Cafe](https://www.facebook.com/roncafebar)
+- [Zabu 食堂/咖啡烘培](https://www.facebook.com/pages/Zabu食堂咖啡烘培-存在榕樹下/402977626444567)
+- [RON Cafe+Bar](https://www.facebook.com/roncafebar)
 - [Fika Fika Cafe](https://www.facebook.com/FikaFikaCafe)
 
 | name         | location | WiFi   | Power Fee | Recommend for working | Cat? |
