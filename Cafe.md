@@ -12,3 +12,14 @@
 | Xiaomijo Cafe | 10 mins  | 40M/15M | $0        | 4.5 / 5               |      |
 
 <sub>*location: minutes of travel in nearest MRT</sub>
+
+#### Template
+
+- Location
+- Quietness
+- Water refill frequency
+- WiFi Speed
+- Power Fee
+- Recommend for Working
+- Cat
+- Coffees
