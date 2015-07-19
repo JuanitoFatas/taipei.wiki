@@ -5,9 +5,10 @@
 - [RON Cafe+Bar](https://www.facebook.com/roncafebar)
 - [Fika Fika Cafe](https://www.facebook.com/FikaFikaCafe)
 
-| name         | location | WiFi   | Power Fee | Recommend for working | Cat? |
-| ------------ | -------- | ------ | --------- | --------------------- | ---- |
-| Zabu         | 20 mins  | 20M/5M | $50       | 2.5 / 5               | Yes  |
-| Homey's Cafe | 7 mins   |        | $0        | 3.5 / 5               |      |
+| name          | location | WiFi    | Power Fee | Recommend for working | Cat? |
+| ------------- | -------- | ------- | --------- | --------------------- | ---- |
+| Zabu          | 20 mins  | 20M/5M  | $50       | 2.5 / 5               | Yes  |
+| Homey's Cafe  | 7 mins   |         | $0        | 3.5 / 5               |      |
+| Xiaomijo Cafe | 10 mins  | 40M/15M | $0        | 4.5 / 5               |      |
 
 <sub>*location: minutes of travel in nearest MRT</sub>
