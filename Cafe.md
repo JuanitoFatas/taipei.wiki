@@ -5,6 +5,7 @@
 - [RON Cafe+Bar](https://www.facebook.com/roncafebar)
 - [Fika Fika Cafe](https://www.facebook.com/FikaFikaCafe)
 - [FabCafe](https://www.facebook.com/FabcafeTaipei)
+- [YabooCafe](https://www.facebook.com/yaboo.lalala)
 
 | name          | location | WiFi    | Power Fee | Recommend for working | Cat? |
 | ------------- | -------- | ------- | --------- | --------------------- | ---- |
